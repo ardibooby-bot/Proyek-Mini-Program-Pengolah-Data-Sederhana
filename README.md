@@ -1,2 +1,2 @@
-# Proyek-Mini-Program-Pengolah-Data-Sederhana
-Menghitung frekuensi kata dari sebuah teks
+Proyek kasir toko sederhana
+Kasir toko dengan stok barang
